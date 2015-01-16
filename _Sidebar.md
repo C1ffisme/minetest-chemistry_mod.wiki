@@ -1,1 +1,1 @@
-You will need minetest to play this! Download minetest at <minetest.net>!
+You will need minetest to play this! Download minetest at <http://minetest.net/> !

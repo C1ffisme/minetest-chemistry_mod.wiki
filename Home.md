@@ -6,4 +6,4 @@ Not much exists at the moment, so this is short. If you want to support, PLEASE 
 
 This mod is not available on the minetest forums, so if you want the mod, you will have to download it from github.
 
-[Oil | https://github.com/C1ffisme/minetest-chemistry_mod/wiki/Oil]
+[[Oil|https://github.com/C1ffisme/minetest-chemistry_mod/wiki/Oil]]
